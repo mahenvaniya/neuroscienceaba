@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neuroscienceaba.com/sitemap.xml
