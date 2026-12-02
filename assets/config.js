@@ -4,7 +4,7 @@
  */
 window.SITE_CONFIG = {
   businessName: "Neuroscience ABA",
-  location: "Plainsboro, NJ",
+  location: "1415 Ravens Crest Dr., Plainsboro, NJ",
   phoneDisplay: "+1 (401) 919-7694",
   phoneHref: "+14019197694",
   contactEmail: "mvaniya@instructor.post.edu",
