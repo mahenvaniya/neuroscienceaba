@@ -187,6 +187,12 @@ p{margin:0;color:var(--muted);line-height:1.72}
 .team-card span{font-size:11px;color:var(--muted)}
 .team-photo{width:32px;height:42px;border-radius:4px;object-fit:cover;object-position:center top;flex-shrink:0;border:1.5px solid var(--sage-2);box-shadow:var(--shadow-sm)}
 .team-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--sage-2) 0%,var(--mint) 100%);display:grid;place-items:center;color:var(--ink-2);font-family:Manrope,sans-serif;font-size:14px;font-weight:800;flex-shrink:0}
+.team-synopsis-section{background:var(--surface)}
+.team-synopsis-body{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.team-synopsis-body p{font-size:15px;line-height:1.75;color:var(--ink-2)}
+.team-commitment{margin-top:8px;background:linear-gradient(135deg,rgba(90,122,106,.10) 0%,rgba(165,208,187,.18) 100%);border:1.5px solid rgba(90,122,106,.22);border-left:4px solid var(--sage);border-radius:12px;padding:20px 24px;display:flex;flex-direction:column;gap:8px}
+.commitment-label{font-size:11px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--sage)}
+.team-commitment p{font-size:15px;line-height:1.75;color:var(--ink);font-weight:500;margin:0}
 
 /* Contact */
 .contact-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:36px;align-items:start}
