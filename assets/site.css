@@ -31,7 +31,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .brand:hover{opacity:.82}
 .brand-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,var(--emerald) 0%,var(--sky) 100%);color:#fff;box-shadow:0 4px 16px rgba(16,185,129,.35)}
 .brand-mark svg{width:24px;height:24px}
-.site-logo{height:32px;width:auto;display:block;object-fit:contain}
+.site-logo{height:28px!important;max-height:28px;width:auto!important;max-width:110px;display:block!important;object-fit:contain;flex-shrink:0}
 .nav-links{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600}
 .nav-links a{color:var(--muted);transition:color var(--t);position:relative;padding-bottom:3px}
 .nav-links a::after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:2.5px;background:linear-gradient(90deg,var(--emerald),var(--sky));border-radius:2px;transform:scaleX(0);transition:transform .22s var(--ease-b);transform-origin:left}
@@ -195,7 +195,7 @@ p{margin:0;color:var(--muted);line-height:1.72}
 /* About */
 .about-callout{background:linear-gradient(135deg,#fff 0%,rgba(209,250,229,.3) 50%,rgba(224,242,254,.3) 100%);border:1.5px solid var(--line);padding:34px;border-radius:26px;box-shadow:var(--shadow-sm)}
 .about-callout-logo{text-align:center;margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-.about-logo{height:56px;width:auto;margin:0 auto;object-fit:contain}
+.about-logo{height:56px!important;max-height:56px;width:auto!important;max-width:180px;margin:0 auto;object-fit:contain;display:block}
 .owner-card{display:flex;align-items:center;gap:18px;margin-top:28px}
 .owner-avatar{width:62px;height:62px;background:linear-gradient(135deg,var(--emerald-light) 0%,var(--sky-light) 100%);border-radius:50%;display:grid;place-items:center;color:var(--emerald-2);font-family:Manrope,sans-serif;font-size:24px;font-weight:800}
 .owner-card strong{display:block;font-size:16px}
@@ -260,7 +260,7 @@ p{margin:0;color:var(--muted);line-height:1.72}
 .site-footer{background:linear-gradient(160deg,#0a2018 0%,#0d2820 60%,#141c38 100%);color:#fff;padding:70px 0 24px;margin-top:88px}
 .footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.1fr;gap:44px;padding-bottom:52px}
 .footer-brand{background:rgba(255,255,255,.92);border-radius:10px;padding:5px 9px;display:inline-flex;align-items:center;margin-bottom:6px}
-.footer-brand .site-logo{height:40px}
+.footer-brand .site-logo{height:36px!important;max-height:36px;max-width:130px}
 .footer-brand+p{color:rgba(195,218,208,.7);max-width:290px;font-size:13px;margin-top:14px;line-height:1.75}
 .footer-col h4{font-family:Manrope,sans-serif;color:rgba(255,255,255,.95);font-size:13px;font-weight:700;letter-spacing:.3px;margin-bottom:18px}
 .footer-col a,.footer-col span{display:block;color:rgba(185,215,200,.65);font-size:13px;margin:10px 0;transition:color var(--t)}
